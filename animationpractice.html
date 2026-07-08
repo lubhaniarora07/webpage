@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .animated-box{
+                      height:500px;
+                      width:700px;
+                      background-color:white;
+                      position:relative;
+                      border: 1px solid black;
+                      
+              }
+        .circle{ 
+                   height:100px;
+                   width:100px;
+                   border-radius:50%;
+                   position:absolute;
+                   /* top:40%; */
+                   animation: fun 3s infinite ease-in-out;
+        }
+        .circle-1{
+            background-color:pink;
+            animation-delay: 0ms;
+
+        }
+        .circle-2{ 
+                   background-color:rgb(122, 236, 122);
+                   left: 20%;
+                    animation-delay: 200ms;
+        }
+        .circle-3{ 
+                   background-color:rgb(236, 223, 99);
+                   left: 40%;
+                   animation-delay: 400ms;
+        
+        }
+        .circle-4{ 
+                   background-color:rgb(117, 151, 202);
+                   left: 60%;
+                   animation-delay: 600ms;
+        
+        
+        }
+        .circle-5{ 
+                   background-color:rgb(34, 202, 202);
+                   left: 80%;
+                   animation-delay:  800ms;
+        }
+        @keyframes fun{
+                0%,100%{
+                    top: 20%;
+                }
+                50%{
+                    top: 40%;    
+                }
+                
+                
+        }
+    </style>
+    
+</body>
+       <div class="animated-box">
+           <div class="circle circle-1"></div>
+           <div class="circle circle-2"></div>
+           <div class="circle circle-3"></div>
+           <div class="circle circle-4"></div>
+           <div class="circle circle-5"></div>
+       </div>
+</html>

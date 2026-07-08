@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PROP-AGE REALTY</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #e8e8e8;
+      color: black;
+    }
+
+    header {
+      background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    #heading {
+      color: pink;
+      animation-name: moveText;
+      animation-duration: 3s;
+      animation-iteration-count: infinite;
+    }
+
+    @keyframes moveText {
+      0% {
+        color: pink;
+        transform: translateY(0);
+      }
+
+      50% {
+        color: yellow;
+        transform: translateY(10px);
+      }
+
+      100% {
+        color: pink;
+        transform: translateY(0);
+      }
+    }
+
+    nav {
+      background: black;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    section {
+      padding: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 18px;
+      margin: 15px 0;
+      border-radius: 8px;
+    }
+
+    .card:hover {
+      background: lightyellow;
+      transform: scale(1.02);
+    }
+
+    button {
+      background-color: black;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background-color: green;
+    }
+
+    img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 8px;
+    }
+
+    input, textarea {
+      width: 90%;
+      max-width: 500px;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid gray;
+      border-radius: 5px;
+    }
+
+    table {
+      width: 100%;
+      background: white;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid gray;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: black;
+      color: white;
+    }
+
+    footer {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media only screen and (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px;
+      }
+
+      header {
+        padding: 35px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1 id="heading">PROP-AGE REALTY</h1>
+    <p>A simple realty website</p>
+    <h2>Welcome!</h2>
+    <input type="text" placeholder="Search property here">
+    <br>
+    <button>Visit the Site Here</button>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#places">Places</a>
+    <a href="#services">Services</a>
+    <a href="#price">Price</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h1>About Realty</h1>
+    <p>PROP-AGE REALTY is a useful real estate site in Faridabad.</p>
+
+    <ul>
+      <li>Buy Property</li>
+      <li>Sell Property</li>
+      <li>Rent Property</li>
+      <li>Visit Property</li>
+    </ul>
+  </section>
+
+  <section id="places">
+    <h1>Popular Places</h1>
+
+    <img src="../../images aagman.jpg" alt="Aagman Society">
+
+    <div class="card">
+      <h3>AAGMAN SOCIETY</h3>
+      <p>A main market with shops, food, and culture.</p>
+    </div>
+
+    <div class="card">
+      <h3>Swimming Pool and Playground</h3>
+      <p>A beautiful place with swimming pool and playground facilities.</p>
+    </div>
+
+    <div class="card">
+      <h3>The Aagman Locality</h3>
+      <p>A modern place with restaurants, shops, and peaceful surroundings.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h1>Our Services</h1>
+
+    <div class="card">
+      <h3>Property Buying</h3>
+      <p>We help people buy good homes and shops.</p>
+    </div>
+
+    <div class="card">
+      <h3>Property Selling</h3>
+      <p>We help owners sell their property easily.</p>
+    </div>
+
+    <div class="card">
+      <h3>Property Rent</h3>
+      <p>We help students and families find rental rooms and flats.</p>
+    </div>
+  </section>
+
+  <section id="price">
+    <h1>Property Price Table</h1>
+
+    <table>
+      <tr>
+        <th>Property</th>
+        <th>Location</th>
+        <th>Price</th>
+      </tr>
+
+      <tr>
+        <td>Flat</td>
+        <td>Aagman Society</td>
+        <td>₹25 Lakh</td>
+      </tr>
+
+      <tr>
+        <td>Shop</td>
+        <td>Main Market</td>
+        <td>₹15 Lakh</td>
+      </tr>
+
+      <tr>
+        <td>Room</td>
+        <td>Faridabad</td>
+        <td>₹8000 Rent</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="food">
+    <h1>Nearby Food</h1>
+    <img src="../../images.jpg" alt="Food Shops">
+    <p>Shops have tasty foods like momos, pizza, burgers, and many more.</p>
+  </section>
+
+  <section id="contact">
+    <h1>Contact Us</h1>
+
+    <form>
+      <input type="text" placeholder="Enter your name">
+      <input type="email" placeholder="Enter your email">
+      <input type="number" placeholder="Enter your phone number">
+      <textarea placeholder="Write your message"></textarea>
+      <br>
+      <button>Submit</button>
+    </form>
+  </section>
+
+  <header>
+    <h1>PROP-AGE REALTY</h1>
+    <h2>Thank You!</h2>
+  </header>
+
+  <footer>
+    <p>Student Project | PROP-AGE REALTY</p>
+  </footer>
+
+</body>
+</html>

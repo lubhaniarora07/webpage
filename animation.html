@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+       <style>
+              .animated-box{
+                            height:400px;
+                            width:400px;
+                            background-color:aqua;
+                            animation:fun 3s infinite;
+              }
+              @keyframes fun{
+                0%{
+                    background-color: aqua;
+                    rotate:0deg;
+                }
+                33%{
+                    border-radius:50%;
+                    background-color: rgb(212, 196, 122);
+                }
+                66%{
+                    
+                    background-color: rgb(15, 252, 173);
+                }
+                100%{
+                    border-radius:0%;
+                    background-color: rgb(32, 83, 112);
+                    rotate:45deg;
+                }
+                
+                
+              }
+       </style>
+<body>
+     <div class="animated-box"></div>
+    
+</body>
+</html>
